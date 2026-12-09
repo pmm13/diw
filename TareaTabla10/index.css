@@ -1,0 +1,22 @@
+td {
+    padding: 3px;
+}
+th, table{
+    border-bottom: 1px solid black;
+    border-collapse: collapse;
+    padding: 3px;
+    margin: 3px;
+}
+.negrita{
+    font-weight: bold;
+}
+
+.azul{
+    color: rgb(72, 72, 244);
+    font-weight: bold;
+    padding: 20px;
+}
+
+.yellow{
+    background-color: yellow;
+}

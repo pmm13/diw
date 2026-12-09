@@ -1,0 +1,25 @@
+.wrapper{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 10px;
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.title{
+    grid-column: 1  ;
+    grid-row: 1;
+}
+.grupo1{
+    grid-column: 1  ;
+    grid-row: 2;
+}
+
+.grupo2{
+    grid-column: 2  ;
+    grid-row: 1;
+}
+
+.grupo3{
+    grid-column: 2  ;
+    grid-row: 2;
+}
