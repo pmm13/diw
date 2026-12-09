@@ -7,29 +7,30 @@
 }
 
 .introduccion{
-    display: grid;
-    
     background-color: rgb(225, 221, 221);
     border-radius: 30px;
     padding: 5px;
-    height: 350px;
+    height: 780px;
     width: calc(100% - 35px);
     margin: 15px;
 }
 
 .fotoperfil{
-
     margin: 15px;
     border-radius: 50%;
-    border: rgb(139, 139, 139) solid 3px;
+    border: rgb(227, 221, 221) solid 3px;
+    z-index: 1;
+    position: absolute;
+    top: 35%;
+    left: 7%;
 }
 
 .banner{
     margin: 15px;
     border-radius: 30px;
     border: rgb(139, 139, 139) solid 3px;
-    height:340px;
-     width: calc(80% - 30px)
+    height: 340px;
+    width: calc(80% - 30px)
 }
 
 .circulo{
